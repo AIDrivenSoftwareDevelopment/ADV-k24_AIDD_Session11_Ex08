@@ -1,0 +1,143 @@
+✔ đổi giờ lịch không tồn tại trả 404 (290.7399ms)
+✖ đổi giờ với khung giờ sai định dạng hoặc kết thúc không sau bắt đầu trả 400 (20.231ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  404 !== 400
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex08/app/tests/reschedule.test.js:19:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 400,
+    operator: 'strictEqual'
+  }
+
+✖ đổi giờ lịch đã hủy trả 409 và giữ nguyên dữ liệu (28.3404ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  404 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex08/app/tests/reschedule.test.js:35:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 409,
+    operator: 'strictEqual'
+  }
+
+✖ đổi giờ lịch đã bắt đầu hoặc đã qua trả 409 và giữ nguyên dữ liệu (15.5158ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  404 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex08/app/tests/reschedule.test.js:48:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 409,
+    operator: 'strictEqual'
+  }
+
+✖ đổi giờ với dữ liệu hợp lệ ở Task 2 tạm trả 501 và chưa đổi giờ trong CSDL (14.7954ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  404 !== 501
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex08/app/tests/reschedule.test.js:60:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 501,
+    operator: 'strictEqual'
+  }
+
+ℹ tests 5
+ℹ suites 0
+ℹ pass 1
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 625.7208
+
+✖ failing tests:
+
+test at tests\reschedule.test.js:14:1
+✖ đổi giờ với khung giờ sai định dạng hoặc kết thúc không sau bắt đầu trả 400 (20.231ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  404 !== 400
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex08/app/tests/reschedule.test.js:19:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 400,
+    operator: 'strictEqual'
+  }
+
+test at tests\reschedule.test.js:29:1
+✖ đổi giờ lịch đã hủy trả 409 và giữ nguyên dữ liệu (28.3404ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  404 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex08/app/tests/reschedule.test.js:35:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 409,
+    operator: 'strictEqual'
+  }
+
+test at tests\reschedule.test.js:43:1
+✖ đổi giờ lịch đã bắt đầu hoặc đã qua trả 409 và giữ nguyên dữ liệu (15.5158ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  404 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex08/app/tests/reschedule.test.js:48:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 409,
+    operator: 'strictEqual'
+  }
+
+test at tests\reschedule.test.js:55:1
+✖ đổi giờ với dữ liệu hợp lệ ở Task 2 tạm trả 501 và chưa đổi giờ trong CSDL (14.7954ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  404 !== 501
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex08/app/tests/reschedule.test.js:60:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 404,
+    expected: 501,
+    operator: 'strictEqual'
+  }

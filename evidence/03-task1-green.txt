@@ -1,0 +1,15 @@
+✔ isBookingNotStarted: lịch ở ngày tương lai là chưa bắt đầu (0.9484ms)
+✔ isBookingNotStarted: lịch cùng ngày có giờ bắt đầu lớn hơn giờ hiện tại là chưa bắt đầu (0.1327ms)
+✔ isBookingNotStarted: lịch cùng ngày đúng giờ bắt đầu hoặc đã qua giờ là đã bắt đầu (0.2067ms)
+✔ isBookingNotStarted: lịch ngày đã qua trả về false (1.7569ms)
+✔ isValidTimeRange: nhận khung giờ HH:MM hợp lệ có giờ kết thúc sau giờ bắt đầu (0.6572ms)
+✔ isValidTimeRange: từ chối khi kết thúc bằng hoặc trước bắt đầu (0.1956ms)
+✔ isValidTimeRange: từ chối định dạng sai hoặc giờ phút ngoài 00:00-23:59 (0.2159ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 163.1096

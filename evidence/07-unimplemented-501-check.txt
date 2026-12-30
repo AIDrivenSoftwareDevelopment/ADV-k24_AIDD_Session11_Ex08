@@ -1,0 +1,5 @@
+POST /api/bookings -> tạo lịch id=4 (2099-10-01 09:00-10:00)
+PATCH /api/bookings/4/reschedule {"startTime":"11:00","endTime":"12:00"}
+HTTP Status: 501
+Response Body: {"error":"Chưa cài đặt lưu giờ mới (thuộc Task 3)"}
+Kiểm tra lại GET /api/bookings -> id=4 vẫn giữ 09:00-10:00 (status=booked)

@@ -1,0 +1,68 @@
+=== Mutation: bo kiem tra existing.status !== 'booked' khi reschedule ===
+
+> test
+> node --test
+
+✔ đặt được một lịch hợp lệ (306.331ms)
+✔ giờ kết thúc không sau giờ bắt đầu thì bị từ chối (5.5823ms)
+✔ đặt chồng giờ cùng phòng bị từ chối (14.1477ms)
+✔ hai lịch liền kề đều được nhận (22.1814ms)
+✔ chuỗi lặp trùng một tuần thì báo ngày trùng, chưa lưu gì (23.2196ms)
+✔ đặt lặp 3 tuần tạo đúng 3 buổi cách nhau 7 ngày (9.1385ms)
+✔ hủy lịch chỉ đổi trạng thái, không xóa dòng (23.2541ms)
+✔ hủy lịch không tồn tại trả 404 (3.8538ms)
+✔ hủy lịch đã qua bị từ chối, lịch vẫn "Đã đặt" (17.5418ms)
+✔ isBookingNotStarted: lịch ở ngày tương lai là chưa bắt đầu (1.8409ms)
+✔ isBookingNotStarted: lịch cùng ngày có giờ bắt đầu lớn hơn giờ hiện tại là chưa bắt đầu (0.6665ms)
+✔ isBookingNotStarted: lịch cùng ngày đúng giờ bắt đầu hoặc đã qua giờ là đã bắt đầu (0.2974ms)
+✔ isBookingNotStarted: lịch ngày đã qua trả về false (1.5712ms)
+✔ isValidTimeRange: nhận khung giờ HH:MM hợp lệ có giờ kết thúc sau giờ bắt đầu (0.4832ms)
+✔ isValidTimeRange: từ chối khi kết thúc bằng hoặc trước bắt đầu (0.1716ms)
+✔ isValidTimeRange: từ chối định dạng sai hoặc giờ phút ngoài 00:00-23:59 (0.3612ms)
+✔ đổi giờ lịch không tồn tại trả 404 (374.0343ms)
+✔ đổi giờ với khung giờ sai định dạng hoặc kết thúc không sau bắt đầu trả 400 (32.8382ms)
+✖ đổi giờ lịch đã hủy trả 409 và giữ nguyên dữ liệu (27.3517ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  501 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex08/app/tests/reschedule.test.js:35:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 501,
+    expected: 409,
+    operator: 'strictEqual'
+  }
+
+✔ đổi giờ lịch đã bắt đầu hoặc đã qua trả 409 và giữ nguyên dữ liệu (20.6115ms)
+✔ đổi giờ với dữ liệu hợp lệ ở Task 2 tạm trả 501 và chưa đổi giờ trong CSDL (17.6323ms)
+ℹ tests 21
+ℹ suites 0
+ℹ pass 20
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 889.3519
+
+✖ failing tests:
+
+test at tests\reschedule.test.js:29:1
+✖ đổi giờ lịch đã hủy trả 409 và giữ nguyên dữ liệu (27.3517ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  501 !== 409
+  
+      at TestContext.<anonymous> (file:///C:/Users/duyho/Downloads/AI_DRIVEN_BTVN/Session11/ex08/app/tests/reschedule.test.js:35:10)
+      at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+      at async Test.run (node:internal/test_runner/test:932:9)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:629:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 501,
+    expected: 409,
+    operator: 'strictEqual'
+  }

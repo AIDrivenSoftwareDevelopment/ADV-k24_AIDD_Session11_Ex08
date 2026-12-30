@@ -1,0 +1,11 @@
+=== git status --short ===
+ M server/index.js
+ M src/date.js
+?? evidence/
+?? tests/date.test.js
+?? tests/reschedule.test.js
+
+=== git diff --stat ===
+ server/index.js | 38 ++++++++++++++++++++++++++++++++++----
+ src/date.js     | 13 +++++++++++++
+ 2 files changed, 47 insertions(+), 4 deletions(-)
